@@ -1,5 +1,5 @@
 public class Clase2 {
     public static int doble(int numero) {
-        return numero * 2;
+        return numero + numero;
     }
 }
