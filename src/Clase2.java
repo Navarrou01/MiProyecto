@@ -1,6 +1,6 @@
 public class Clase2 {
     public static int doble(int numero) {
-        return Math.multiplyExact(numero, 2);
+        return Math.multiplyExact(numero, 3);
     }
 
     public static int triple(int numero) {
